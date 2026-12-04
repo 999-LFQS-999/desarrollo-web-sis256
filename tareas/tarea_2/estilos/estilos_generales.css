@@ -1,0 +1,111 @@
+:root {
+	/* Paleta verde agradable para una pagina limpia y amigable a la vista */
+	--green-900: #125542; /* oscuro - para texto principal */
+	--green-700: #2e7d32; /* principal */
+	--green-500: #43a047; /* acento */
+	--green-300: #8bc34a; /* claro */
+	--mint-100:  #e9f7ef; /* fondo suave */
+	--mint-200:  #dff3e8; /* fondo degradado */
+	--accent:    #a5d6a7; /* acento suave */
+	--neutral:   #ffffff; /* tarjetas */
+	--muted:     #f4fff5; /* tonos muy suaves */
+	--text:      #2d664a; /* color de texto */
+	--shadow:    rgba(18,53,36,0.08); /* sombra suave */
+}
+
+/* Contenedor centrado */
+.contenedor{
+	max-width:900px;
+	margin:36px auto;
+	padding:24px;
+}
+
+/* Encabezados */
+h1,h2,h3{ margin:0 0 10px 0; font-weight:600; color:var(--green-900); }
+h1{ font-size:1.9rem; }
+
+/* Texto */
+p{ margin:0 0 12px 0; color:var(--text)}
+
+/* Textos alternativos */
+span{ color:var(--green-700); font-weight:500; }
+
+/* Etiquetas de formulario */
+label{
+	display:block;
+	margin-bottom:6px;
+	font-weight:500;
+	color:var(--green-700);
+}
+
+/* Campos de formulario */
+input[type="text"],input[type="email"]{
+	width:30%;
+	padding:8px 12px;
+	border:1px solid var(--accent);
+	border-radius:8px;
+}
+
+/* Campos de formulario adicionales */
+input[type="number"], input[type="color"]{
+	width:9%;
+	padding:8px 12px;
+	border:1px solid var(--accent);
+	border-radius:8px;
+	box-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+	transition:border-color 150ms ease, box-shadow 150ms ease;
+}
+
+
+/* Campo de contraseña */
+input[type="password"]{
+	width:30%;
+	padding:8px 12px;
+	border:1px solid var(--accent);
+	border-radius:8px;
+	box-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+	transition:border-color 150ms ease, box-shadow 150ms ease;
+}
+
+/* Campo de texto multilinea */
+input[type="hidden"]{
+	display:none;
+	border: 1px solid var(--accent);
+	border-radius:8px;
+}
+
+/* Tarjetas limpias */
+.cartas{
+	background: linear-gradient(180deg, var(--neutral), rgba(245,255,249,0.8)); 
+	box-shadow: 0 6px 18px var(--shadow);
+	border-left:6px solid var(--accent); 
+}
+
+/* Botones agradables */
+.btn{
+	display:inline-block; 
+	padding:10px 16px; 
+	border-radius:10px; 
+	background: linear-gradient(90deg, var(--green-500), var(--green-300));
+	color: white;
+	text-decoration:none;
+	font-weight:600;
+	box-shadow: 0 6px 14px rgba(67,160,71,0.18);
+	transition:transform 150ms ease, box-shadow 150ms ease, opacity 150ms ease;
+}
+.btn:hover{ transform:translateY(-3px); box-shadow: 0 14px 30px rgba(18,53,36,0.12); } /* elevación al pasar el mouse */
+
+/* Encabezado con fondo translúcido */
+.encabezado{
+	background: rgba(255,255,255,0.28);
+	backdrop-filter: blur(6px);
+	padding:12px 20px;
+	border-radius:10px;
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	margin-bottom:20px;
+}
+.destacado{ font-weight:700; color:var(--green-700); } 
+
+

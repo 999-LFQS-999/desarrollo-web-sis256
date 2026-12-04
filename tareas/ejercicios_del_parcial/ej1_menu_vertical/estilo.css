@@ -1,0 +1,60 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+#pagina {
+  width: 900px;
+  margin: 0 auto;
+  border: 1px solid #000;
+}
+
+#encabezado {
+  height: 200px;
+  background-color: #b8cce4;
+  text-align: center;
+  padding: 30px;
+}
+
+#encabezado h1 { color: red;      font-size: 22px; }
+#encabezado h2 { color: blue;     font-size: 16px; }
+#encabezado h3 { color: #b8860b;  font-size: 13px; }
+
+#cuerpo {
+  overflow: hidden; 
+}
+
+#menu {
+  float: left;
+  width: 120px;
+  background-color: #333;
+  min-height: 250px;
+}
+
+#menu ul {
+  list-style: none;
+}
+
+#menu ul li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-bottom: 1px solid #555;
+  font-size: 13px;
+}
+
+
+#contenido {
+  float: left;
+  width: 780px;
+  padding: 20px;
+  font-size: 13px;
+  line-height: 1.8;
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 5 - Color en lista</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        .contenedor {
+            border: 1px solid #ccc;
+            padding: 15px;
+            width: 350px;
+            background-color: white;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            padding: 8px;
+            margin: 5px 0;
+            cursor: pointer;
+            border: 1px solid #ddd;
+            list-style: disc;
+        }
+
+        li:hover {
+            opacity: 0.85;
+        }
+
+        .seleccionado-borde {
+            border: 2px solid #333;
+            font-weight: bold;
+        }
+
+        #infoSeleccionado {
+            color: #1565C0;
+            font-style: italic;
+            margin-top: 8px;
+        }
+
+        .controles {
+            margin-top: 15px;
+        }
+
+        .controles input {
+            padding: 5px;
+            border: 1px solid #aaa;
+            width: 150px;
+        }
+
+        .controles button {
+            padding: 6px 14px;
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-left: 5px;
+        }
+
+        .controles button:hover {
+            background-color: #1976D2;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Cambio de color de fondo en lista</h2>
+
+    <div class="contenedor">
+        <strong>Lista de tareas:</strong>
+        <ul id="miLista">
+            <li id="elemento1" onclick="seleccionar('elemento1')">Estudiar JavaScript</li>
+            <li id="elemento2" onclick="seleccionar('elemento2')">Practicar DOM</li>
+            <li id="elemento3" onclick="seleccionar('elemento3')">Hacer ejercicios</li>
+        </ul>
+        <p id="infoSeleccionado">Ningún elemento seleccionado</p>
+    </div>
+
+    <div class="controles">
+        <label>Color: </label>
+        <input type="text" id="nuevoColor" placeholder="ej: blue, red, green">
+        <button onclick="cambiandoColor()">Cambiar color fondo</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

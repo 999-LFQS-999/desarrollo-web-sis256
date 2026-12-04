@@ -1,0 +1,103 @@
+<aside class="col-izquierda">
+    <h3>Contacto Académico</h3>
+    <hr>
+    <p>Formulario institucional</p>
+    <p>Respuestas con fines educativos</p>
+    <hr>
+    <span>Datos confidenciales</span>
+</aside>
+
+<main class="col-central">
+    <h1>Formulario de Contacto</h1>
+    <img src="multimedia/mensaje.webp" alt="Mensaje" class="media-full">
+    <div class="cartas">
+        <form action="#" method="post">
+            <h3>Información Personal</h3>
+            <div>
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" required>
+            </div>
+            <div>
+                <label for="apellido">Apellido</label>
+                <input type="text" name="apellido" id="apellido" required>
+            </div>
+            <div>
+                <label for="correo">Correo Electrónico</label>
+                <input type="email" name="correo" id="correo" required>
+            </div>
+            <hr>
+            <h3>Datos Complementarios</h3>
+            <div>
+                <label>Sexo</label>
+                <div class="radio-group">
+                    <span class="radio-option">
+                        <input type="radio" name="sexo" value="Masculino" id="masculino">
+                        <label for="masculino">Masculino</label>
+                    </span>
+                    <span class="radio-option">
+                        <input type="radio" name="sexo" value="Femenino" id="femenino">
+                        <label for="femenino">Femenino</label>
+                    </span>
+                    <span class="radio-option">
+                        <input type="radio" name="sexo" value="Otro" id="otro">
+                        <label for="otro">Otro</label>
+                    </span>
+                </div>
+            </div>
+            <div>
+                <label for="edad">Edad</label>
+                <input type="number" name="edad" id="edad" min="1" max="120">
+            </div>
+            <div>
+                <label for="fecha_nacimiento">Fecha de Nacimiento</label>
+                <input type="date" name="fecha_nacimiento" id="fecha_nacimiento">
+            </div>
+            <div>
+                <label for="carrera">Carrera</label>
+                <select name="carrera" id="carrera">
+                    <option value="">Selecciona una carrera</option>
+                    <option value="sistemas">Sistemas</option>
+                    <option value="ciencias">Ciencias</option>
+                    <option value="diseño">Diseño</option>
+                </select>
+            </div>
+            <div>
+                <label>
+                    <input type="checkbox" name="ingles">
+                    Estudio Inglés
+                </label>
+            </div>
+            <div>
+                <label for="color">Color Favorito</label>
+                <input type="color" name="color" id="color">
+            </div>
+            <hr>
+            <h3>Mensaje</h3>
+            <div>
+                <label for="mensaje">Escribe tu mensaje</label>
+                <textarea name="mensaje" id="mensaje" required></textarea>
+            </div>
+            <div>
+                <label for="password">Contraseña</label>
+                <input type="password" name="password" id="password" required>
+            </div>
+            <div class="form-buttons" style="margin-top:20px;">
+                <button type="submit" class="btn">Enviar</button>
+                <button type="reset" class="btn secondary">Limpiar</button>
+            </div>
+        </form>
+    </div>
+</main>
+
+<aside class="col-derecha">
+    <h3>Información Importante</h3>
+    <div class="cartas">
+        <p>Este formulario es únicamente para fines académicos.</p>
+    </div>
+    <div class="cartas">
+        <p>Los datos ingresados no serán almacenados en una base de datos.</p>
+    </div>
+    <div class="cartas">
+        <p>Gracias por tomarte el tiempo de completar el formulario.</p>
+    </div>
+</aside>

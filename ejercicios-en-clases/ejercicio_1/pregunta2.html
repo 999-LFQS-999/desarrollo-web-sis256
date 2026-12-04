@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pregunta 2</title>
+  <style>
+    body {
+        border: 3px solid #F79646;
+        display: inline-block;
+        justify-content: center;
+        padding: 20px 40px;
+    }
+
+    select, input[type="number"] {
+      border: 2px solid #F79646;
+    }
+    .formulario { 
+        align-items: center;
+        display: inline-block;
+    }
+     .fila {
+       display: flex; align-items: center; gap: 20px; margin-bottom: 20px; 
+      }
+    button {
+      background-color: #F79646;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="formulario">
+    <form action="tabla.php" method="POST">
+      <div class="fila">
+        <label for="operacion">operación</label>
+        <select name="operacion" id="operacion">
+          <option value="Suma">Suma</option>
+          <option value="Resta">Resta</option>
+          <option value="Multiplicacion">Multiplicación</option>
+          <option value="Division">División</option>
+        </select>
+        <label for="n">n</label>
+        <input type="number" name="n" id="n" min="1" value="5" style="width:80px;">
+      </div>
+      <button type="submit">Generar</button>
+    </form>
+  </div>
+</body>
+</html>

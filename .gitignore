@@ -1,0 +1,17 @@
+# Archivos temporales y binarios pesados
+*.tmp
+*.log
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Subidas locales de prueba en tarea_6
+tareas/tarea_6/images/*
+!tareas/tarea_6/images/.gitkeep
+
+# Sistema operativo e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 3</title>
+    <style>
+        #contenedor {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            margin: 0 auto;
+            width: 100%;
+        }
+        body {
+            padding: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 900px;
+        }
+        #nombre {
+            width: 400px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px 12px;
+            text-align: center;
+        }
+        th {
+            background-color: rgb(9, 12, 81);
+            color: white;
+        }
+        #aprobados {
+            color: green;
+            margin: 4px 0;
+        }
+        #reprobados {
+            color: red;
+            margin: 4px 0;
+        }
+        #nombres {
+            color: blue;
+            margin: 4px 0;
+        }
+    </style>
+
+    <script>
+        // ─── Constructor ───────────────────────
+        function Estudiante(nombre, n1, n2, n3) {
+            this.nombre = nombre;
+            this.nota1 = n1;
+            this.nota2 = n2;
+            this.nota3 = n3;
+        }
+
+        // ─── Métodos via Prototype ──────────────
+        Estudiante.prototype.promedio = function () {
+            return ((this.nota1 + this.nota2 + this.nota3) / 3).toFixed(2);
+        };
+        Estudiante.prototype.estado = function () {
+            return parseFloat(this.promedio()) >= 51 ? 'Aprobado' : 'Reprobado';
+        };
+
+        // ─── Array de instancias ────────────────
+        var estudiantes = [
+            new Estudiante('Ana Lopez',  75, 82, 90),
+            new Estudiante('Luis Rios',  40, 55, 48),
+            new Estudiante('Maria Paz',  88, 92, 85),
+            new Estudiante('Juan Abad',  60, 70, 65),
+            new Estudiante('Sofia Cruz', 30, 45, 50)
+        ];
+
+        window.onload = function () {
+
+            // ─── filter: aprobados y reprobados ────
+            var aprobados = estudiantes.filter(function (e) {
+                return parseFloat(e.promedio()) >= 51;
+            });
+            var reprobados = estudiantes.filter(function (e) {
+                return parseFloat(e.promedio()) < 51;
+            });
+
+            document.getElementById('aprobados').textContent =
+                'Aprobados: ' + aprobados.length + ' de ' + estudiantes.length;
+
+            document.getElementById('reprobados').textContent =
+                'Reprobados: ' + reprobados.length + ' de ' + estudiantes.length;
+
+            // ─── map: solo nombres ──────────────────
+            var nombres = estudiantes.map(function (e) { return e.nombre; });
+            document.getElementById('nombres').textContent =
+                'Nombres (map): ' + nombres.join(', ');
+
+            // ─── forEach: construir tabla HTML ──────
+            var html = '<table>'
+                + '<tr><th>Nombre</th><th>Nota 1</th><th>Nota 2</th>'
+                + '<th>Nota 3</th><th>Estado</th></tr>';
+
+            estudiantes.forEach(function (e) {
+                var bg = e.estado() === 'Aprobado' ? '#D1FAE5' : '#FEE2E2';
+                html += '<tr style="background:' + bg + '">'
+                    + '<td id="nombre">' + e.nombre + '</td>'
+                    + '<td>' + e.nota1  + '</td>'
+                    + '<td>' + e.nota2  + '</td>'
+                    + '<td>' + e.nota3  + '</td>'
+                    + '<td>' + e.estado() + '</td></tr>';
+            });
+
+            html += '</table>';
+            document.getElementById('tabla').innerHTML = html;
+
+            // ─── JSON.stringify ─────────────────────
+            console.log(JSON.stringify(estudiantes[0]));
+        };
+    </script>
+</head>
+<body>
+    <div id="contenedor">
+        <h2>Ejercicio 3 - Arrays y Objetos (Gestión de Estudiantes)</h2>
+        <div id="tabla"></div>
+        <div style="display: flex;justify-content: start;flex-direction: column; margin-top: 15px; margin-left: -420px;">
+            <p id="aprobados"></p>
+            <p id="reprobados"></p>
+            <p id="nombres"></p>
+        </div>
+    </div>
+</body>
+</html>

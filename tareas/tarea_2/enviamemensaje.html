@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enviame un mensaje</title>
+        <!-- estilos-->
+        <link rel="stylesheet" href="estilos/estilos_generales.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div class="destacado">Envíame un mensaje</div>
+        <a href="yo.html" class="btn">Inicio</a>
+    </header>
+
+    <main class="contenedor">
+        <div class="cartas">
+            <center>
+            <h1>Envíame un mensaje</h1>
+            <img src="../tarea n-2/multimedia/mensaje.webp" alt="icono" style="max-width:300px;height:300px;display:block;margin:0.5rem 0;">
+            <form action="#" method="post">
+                 <form action="" method="get">
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" >
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" name="apellido" >
+
+        <label for="correo">Correo:</label>
+        <input type="email" name="correo" >
+
+        <label for="sexo">Sexo:</label>
+        <input type="radio" name="sexo" value="Masculino"> <span>Masculino</span>
+        <input type="radio" name="sexo" value="Femenino"> <span>Femenino</span>
+        
+        <label for="edad">Edad:</label>
+        <input type="number" name="edad">
+
+        <label for="fecha_nacimiento">Fecha Nacimiento</label>
+        <input type="date" name="fecha_nacimiento" style="color:var(--text);border:1px solid var(--accent);border-radius:8px;">
+
+        <label for="carrera">Carrera</label>
+        <select name="carrera" style="color: var(--text);" >
+            <option value="sistemas">Sistemas</option>
+            <option value="ciencias">Ciencias</option>
+            <option value="diseño">Diseño</option>
+        </select>
+        
+        <label for="ingles">Estudio Ingles</label>
+        <input type="checkbox" name="ingles">
+        
+        <label for="color">Color Favorito</label>
+        <input type="color" name="color" >
+        
+        <label for="mensaje">mensaje</label>
+        
+        <textarea name="mensaje" cols="60" rows="5"></textarea>
+        
+        <input type="hidden" name="prueba" value="3">
+        
+        <label for="password">Contraseña</label>
+        <input type="password" name="password" >
+        
+    <div style="display:flex;gap:8px;margin-top:8px;">
+          <button type="submit" class="btn">Enviar</button>
+          <button type="reset" class="btn" style="background:var(--accent);color:var(--green-900);">Limpiar</button>
+      </div>
+            </form>
+            </center>
+        </div>
+    </main>
+</body>
+</html>

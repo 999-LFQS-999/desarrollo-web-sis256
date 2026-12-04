@@ -1,0 +1,171 @@
+
+body{
+    margin:0;
+    padding:0;
+    background: linear-gradient(180deg,var(--mint-200),var(--mint-100));
+}
+
+/*daatos academicos*/
+
+.header-academico{
+    background:white;
+    padding:25px 40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-bottom:5px solid var(--green-700);
+    box-shadow:0 6px 20px var(--shadow);
+}
+
+.header-academico img{
+    height:110px;
+    width:auto;
+    transition:transform 0.3s ease;
+}
+
+.header-academico img:hover{
+    transform:scale(1.05);
+}
+
+.header-titulo{
+    text-align:center;
+    max-width:900px;
+}
+
+.header-titulo h1{
+    font-size:1.7rem;
+    margin:0;
+    color:var(--green-900);
+}
+
+.header-titulo h2{
+    font-size:1.2rem;
+    margin-top:8px;
+    color:var(--green-700);
+}
+
+/*barra de navegación */
+
+.nav-indice{
+    background:var(--green-900);
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:14px 0;
+    box-shadow:0 8px 20px rgba(0,0,0,0.06);
+}
+
+.nav-indice a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    padding:8px 18px;
+    transition:all 0.3s ease;
+    border-radius:6px;
+}
+
+.nav-indice a:hover{
+    background:var(--green-500);
+    transform:translateY(-2px);
+}
+
+/* partición para las 3 columnas*/
+
+.wrapper-columnas{
+    width:1400px;
+    margin:40px auto;
+    display:flex;
+    gap:25px;
+}
+
+/* 20% */
+.col-izquierda{
+    width:20%;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px var(--shadow);
+    height:fit-content;
+}
+
+/* 50% */
+.col-central{
+    width:50%;
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 12px 30px var(--shadow);
+}
+
+/* 30% */
+.col-derecha{
+    width:30%;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px var(--shadow);
+    height:fit-content;
+}
+
+
+.layout{
+    width:1400px;
+    margin:40px auto;
+    display:flex;
+    gap:25px;
+}
+
+.sidebar{
+    width:20%;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px var(--shadow);
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.main-content{
+    width:80%;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contenedor{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 12px 30px var(--shadow);
+}
+
+/* Grid simple para imágenes */
+.grid{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+/* Multimedia */
+.media{
+    width:100%;
+    border-radius:10px;
+    margin:15px 0;
+}
+
+/*detalles de listas*/
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:8px;
+}
+
+.cartas{
+    padding:20px;
+    border-radius:12px;
+}

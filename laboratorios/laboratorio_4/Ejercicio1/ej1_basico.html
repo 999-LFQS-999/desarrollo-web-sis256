@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Ejercicio 1</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+        }
+        table {
+            width: 50%;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 8px;
+            width: 50%;
+            border: 1px solid grey;
+        }
+        td.impar {
+            background-color: lightblue;
+            color: black;
+        }
+    </style>
+
+    <script>
+        // Clasifica la edad en una categoría
+        function clasificar(e) {
+            if (e < 18) return 'Menor';
+            else if (e < 30) return 'Joven';
+            else if (e < 60) return 'Adulto';
+            else return 'Senior';
+        }
+
+        // Determina si un número es par o impar
+        function parImpar(num) {
+            return (num % 2 === 0) ? 'par' : 'impar';
+            
+        }
+
+        // Calcula el factorial de x
+        function factorial(x) {
+            var f = 1;
+            for (var j = 2; j <= x; j++) f *= j;
+            return f;
+        }
+    </script>
+</head>
+<body>
+    <div id="contenedor">
+        <h3>Ejercicio 1 - JavaScript Básico</h3>
+        <img src="images/anexo.png" alt="Imagen de Anexo">
+    </div>
+    <script>
+        // Solicitar datos al usuario
+        var nombre = prompt('Ingresa tu nombre:');
+        var edad   = parseInt(prompt('Ingresa tu edad:'));
+        var n      = parseInt(prompt('Número para la tabla:'));
+
+        // Mostrar alert con clasificación, factorial y par/impar
+        alert('Hola ' + nombre +
+              '\nClasificación: ' + clasificar(edad) + ' (' + edad + ' años)' +
+              '\n' + n + '! = ' + factorial(n) +
+              ' | ' + n + ' es ' + parImpar(n));
+
+        // Tabla de multiplicar en 2 columnas (1-5 izq, 6-10 der)
+        document.write('<p>Tabla de multiplicar de ' + n + ':</p>');
+        document.write('<table border="1">');
+        for (var i = 1; i <= 5; i++) {
+            document.write('<tr>'
+                + '<td ' + (i % 2 !== 0 ? 'class="impar"' : '') + '>' + n + ' x ' + i + ' = ' + (n * i) + '</td>'
+                + '<td ' + ((i + 5) % 2 === 0 ? 'class="impar"' : '') + '>' + n + ' x ' + (i + 5) + ' = ' + (n * (i + 5)) + '</td>'
+                + '</tr>');
+        }
+        document.write('</table>');
+    </script>
+
+</body>
+</html>

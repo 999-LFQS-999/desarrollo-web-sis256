@@ -1,0 +1,67 @@
+body {
+    margin: 0 auto;
+    background-image: linear-gradient(to right, aqua , yellow );
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    border: 2px solid #90caf9;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 10px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.foto {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    border: 3px solid;
+}
+
+h2 {
+    color: #2f82ff;
+}
+
+h3 {
+    color: #2893ff;
+}
+
+p {
+    color: #3b3b3b;
+    font-size: 14px;
+}
+
+.habilidades ul {
+    list-style: none;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.habilidades li {
+    background-color: #e3f2fd;
+    border-radius: 6px;
+    padding: 5px;
+    font-size: 13px;
+}
+.contacto {
+    background-color: #289eff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    margin-top: 15px;
+}
+
+.contacto:hover {
+    background-color: #1047b6;
+}

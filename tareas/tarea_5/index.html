@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Luis Fernando Quispe Sullca</title>
+    <link rel="stylesheet" href="estilos/estilos_generales.css">
+    <link rel="stylesheet" href="estilos/maquetado_general.css">
+    <style>
+        /* Layout con menú lateral */
+        .layout-principal {
+            display: flex;
+            min-height: calc(100vh - 152px);
+        }
+
+        /* Menú lateral izquierdo */
+        .nav-lateral {
+            width: 155px;
+            min-width: 155px;
+            background-color: var(--green-900);
+            display: flex;
+            flex-direction: column;
+            padding-top: 16px;
+        }
+        .nav-lateral a {
+            display: block;
+            color: #fff;
+            text-decoration: none;
+            padding: 13px 20px;
+            font-size: 0.93em;
+            font-weight: 500;
+            border-left: 4px solid transparent;
+            transition: background-color 0.2s, border-color 0.2s;
+        }
+        .nav-lateral a:hover {
+            background-color: var(--green-700);
+            border-left-color: var(--accent);
+        }
+        .nav-lateral a.activo {
+            background-color: var(--green-700);
+            border-left-color: #fff;
+        }
+
+        /* Zona de contenido dinámico */
+        #contenido {
+            flex: 1;
+            overflow-y: auto;
+        }
+
+        /* wrapper-columnas ocupa el ancho disponible */
+        .wrapper-columnas {
+            margin: 25px 20px;
+            display: flex;
+            gap: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Cabecera fija, igual en todas las páginas -->
+<header class="header-academico">
+    <img src="multimedia/usfx.png" alt="Escudo USFX">
+    <div class="header-titulo">
+        <h1>Universidad Mayor, Real y Pontificia de San Francisco Xavier de Chuquisaca</h1>
+        <h2>Facultad de Tecnología</h2>
+    </div>
+    <img src="multimedia/facultad.png" alt="Escudo Facultad">
+</header>
+
+<div class="layout-principal">
+
+    <!-- Menú lateral -->
+    <nav class="nav-lateral">
+        <a href="#" data-pagina="yo.html"               class="activo">Inicio</a>
+        <a href="#" data-pagina="mifamilia.html"                      >Mi Familia</a>
+        <a href="#" data-pagina="misamigos.html"                      >Mis Amigos</a>
+        <a href="#" data-pagina="miciudad.html"                       >Mi Ciudad</a>
+        <a href="#" data-pagina="mishobbies.html"                     >Mis Hobbies</a>
+        <a href="#" data-pagina="enviamemensaje.html"                 >Contacto</a>
+    </nav>
+
+    <!-- Aquí se inyecta el contenido con AJAX -->
+    <div id="contenido">
+        <div class="wrapper-columnas"></div>
+    </div>
+
+</div>
+
+<script>
+    var enlaces = document.querySelectorAll('.nav-lateral a');
+    var zona    = document.getElementById('contenido');
+
+    function cargar(pagina) {
+        var xhr = new XMLHttpRequest();
+        xhr.open('GET', pagina, true);
+        xhr.onload = function() {
+            zona.innerHTML = '<div class="wrapper-columnas">' + xhr.responseText + '</div>';
+        };
+        xhr.send();
+    }
+
+    enlaces.forEach(function(a) {
+        a.addEventListener('click', function(e) {
+            e.preventDefault();
+            enlaces.forEach(function(x) { x.classList.remove('activo'); });
+            this.classList.add('activo');
+            cargar(this.getAttribute('data-pagina'));
+        });
+    });
+
+    // Carga inicial
+    cargar('yo.html');
+</script>
+
+</body>
+</html>

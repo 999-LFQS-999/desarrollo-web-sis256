@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Introducimos por GET:</h2>
+    <form action="procesar.php" method="get">
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre"><br>
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" name="correo"><br>
+        Carrera:
+        <select name="carrera">
+            <option value="ciencias">Ciencias</option>
+            <option value="sistemas">Sistemas</option>
+            <option value="informatica">Informatica</option>
+        </select><br>
+        <label for="semestre">Semestre:</label>
+        <input type="number" name="semestre"><br>
+        Turno:<br>
+        <label for="turno">Mañana</label>
+        <input type="radio" name="turno" value="mañana"><br>
+        <label for="turno">Tarde</label>
+        <input type="radio" name="turno" value="tarde"><br>
+        <label for="turno">Noche</label>
+        <input type="radio" name="turno" value="noche"><br>
+        <label for="materias">Materias:</label><br>
+        <input type="checkbox" name="materias[]" value="SIS-323">
+        <label for="materias">SIS-323</label><br>
+        <input type="checkbox" name="materias[]" value="SIS-420">
+        <label for="materias">SIS-420</label><br>
+        <input type="checkbox" name="materias[]" value="SIS-457">
+        <label for="materias">SIS-457</label><br>
+        <label for="comentarios">Comentarios:</label><br>
+        <textarea name="comentarios"></textarea><br>
+        <input type="submit" value="Enviar">
+    </form><br><br>
+
+    <h2>Introducimos por POST:</h2>
+    <form action="procesar.php" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre"><br>
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" name="correo"><br>
+        Carrera:
+        <select name="carrera">
+            <option value="ciencias">Ciencias</option>
+            <option value="sistemas">Sistemas</option>
+            <option value="informatica">Informatica</option>
+        </select><br>
+        <label for="semestre">Semestre:</label>
+        <input type="number" name="semestre"><br>
+        Turno:<br>
+        <label for="turno">Mañana</label>
+        <input type="radio" name="turno" value="mañana"><br>
+        <label for="turno">Tarde</label>
+        <input type="radio" name="turno" value="tarde"><br>
+        <label for="turno">Noche</label>
+        <input type="radio" name="turno" value="noche"><br>
+        <label for="materias">Materias:</label><br>
+        <input type="checkbox" name="materias[]" value="SIS-323">
+        <label for="materias">SIS-323</label><br>
+        <input type="checkbox" name="materias[]" value="SIS-420">
+        <label for="materias">SIS-420</label><br>
+        <input type="checkbox" name="materias[]" value="SIS-457">
+        <label for="materias">SIS-457</label><br>
+        <label for="comentarios">Comentarios:</label><br>
+        <textarea name="comentarios"></textarea><br>
+        <input type="submit" value="Enviar">
+    </form>
+
+</body>
+</html>

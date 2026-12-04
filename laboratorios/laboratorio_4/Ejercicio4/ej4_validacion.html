@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 4</title>
+    <style>
+        #contenedor {
+            display: flex;
+            justify-content: center;
+            align-items: start;
+            flex-direction: column;
+            margin: 0 auto;
+            width: 800px;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        h2 {
+            margin-bottom: 16px;
+        }
+        .campo {
+            margin-bottom: 12px;
+        }
+        label {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 14px;
+        }
+        input {
+            width: 400px;
+            height: 30px;
+            padding: 0 8px;
+            font-size: 14px;
+            border: 2px solid #ccc;
+            box-sizing: border-box;
+        }
+        span.error {
+            display: none;
+            color: red;
+            font-size: 12px;
+            margin-top: 2px;
+        }
+        button[type="submit"] {
+            background-color: #2d3e8f;
+            color: white;
+            padding: 10px 24px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div id="contenedor">
+        <h2>Ejercicio 4 - Validación de Formulario de Registro</h2>
+        <form id="miForm">
+            <div class="campo">
+                <label>Nombre completo:</label>
+                <input type="text" id="nombre">
+                <span class="error" id="err_nombre"></span>
+            </div>
+            <div class="campo">
+                <label>Correo electrónico:</label>
+                <input type="text" id="email">
+                <span class="error" id="err_email"></span>
+            </div>
+            <div class="campo">
+                <label>Contraseña:</label>
+                <input type="password" id="pass">
+                <span class="error" id="err_pass"></span>
+            </div>
+            <div class="campo">
+                <label>Teléfono (Bolivia):</label>
+                <input type="text" id="telefono">
+                <span class="error" id="err_telefono"></span>
+            </div>
+            <div class="campo">
+                <label>Fecha (DD/MM/AAAA):</label>
+                <input type="text" id="fecha">
+                <span class="error" id="err_fecha"></span>
+            </div>
+            <button type="submit">Registrarse</button>
+        </form>
+    </div>
+    <script src="validar.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 - Registro de Estudiantes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        .formulario {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #ccc;
+            margin-bottom: 20px;
+            width: 500px;
+        }
+
+        .formulario input {
+            padding: 5px;
+            margin-right: 5px;
+            border: 1px solid #aaa;
+        }
+
+        .formulario button {
+            padding: 6px 14px;
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .formulario button:hover {
+            background-color: #1976D2;
+        }
+
+        #total {
+            color: #c00;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 560px;
+            background-color: white;
+        }
+
+        table th {
+            background-color: #2196F3;
+            color: white;
+            padding: 8px;
+            border: 1px solid #aaa;
+        }
+
+        table td {
+            padding: 7px 10px;
+            border: 1px solid #ccc;
+        }
+
+        .resaltado {
+            color: goldenrod;
+            font-weight: bold;
+        }
+
+        .btnEliminar {
+            background-color: #e53935;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+
+        .btnEliminar:hover {
+            background-color: #b71c1c;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Sistema de Registro de Estudiantes</h2>
+
+    <div class="formulario">
+        <label>Nombre</label>
+        <input type="text" id="nombre" placeholder="Nombre">
+
+        <label>Edad</label>
+        <input type="text" id="edad" placeholder="Edad" style="width:50px">
+
+        <label>Carrera</label>
+        <input type="text" id="carrera" placeholder="Carrera">
+
+        <button onclick="agregarEstudiante()">Agregar</button>
+
+        <p id="total">Total estudiantes registrados: 0</p>
+    </div>
+
+    <table id="miTabla">
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Carrera</th>
+            <th>Acción</th>
+        </tr>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>

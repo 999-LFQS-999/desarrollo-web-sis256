@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="color" id="color">
+    <select name="tema" id="tema">
+        <option value="Claro">Claro</option>
+        <option value="Oscuro">Oscuro</option>
+        <option value="Contraste">Contraste</option>
+        <option value="Pastel">Pastel</option>
+    </select>
+    <button onclick="aumentar()">Añadir Color</button>
+
+    <div id="contenedor-colores" style="display:grid; grid-template-columns: repeat(4,1fr); gap:10px; margin-top:15px;">
+    </div>
+</body>
+</html>

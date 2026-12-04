@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 2</title>
+    <style>
+                #contenedor {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            margin: 0 auto;
+            width: 800px;
+            gap: 20px;
+        }
+        #panel {
+            border: 2px solid black;
+            width: 750px;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+        #lista {
+            border: 2px solid black;
+            width: 750px;
+            height: 100%;
+            padding-inline: 20px;
+            padding-bottom: 20px;
+        }
+        #txtInput {
+            width: 70%;
+        }
+        p {
+            margin-top: -10px;
+        }
+        #b1 {
+            background-color: blue;
+            color: white;
+            width: 20%;
+            height: 30px;
+        }
+        #b2 {
+            background-color: orange;
+            color: white;
+        }
+        #b3 {
+            background-color: red;
+            color: white;
+        }
+        #b2,
+        #b3 {
+            width: 10%;
+            margin-left: 25px;
+        }
+        #b2,
+        #b3,
+        #txtInput {
+            height: 30px;
+        }
+        #seccion-imagen {
+            display: flex;
+            gap: 30px;
+            width: 100%;
+            align-items: flex-start;
+        }
+        #miImagen {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border: none;
+            cursor: pointer;
+            display: block;
+            background-color: #f5f5f5;
+        }
+        #hover-label {
+            font-size: 13px;
+            color: #c0392b;
+            margin-top: 6px;
+            visibility: hidden;
+        }
+        .item-dinamico {
+            margin: 4px 0;
+        }
+        .item-dinamico::before {
+            content: " * ";
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="contenedor">
+        <h2><b>Ejercicio 2 - DOM y Eventos</b></h2>
+
+        <div id="panel">
+            <h3>Panel de Control</h3>
+            <p id="colorLabel">Color actual: Amarillo</p>
+            <p id="cont">Clics: 0</p>
+            <button onclick="cambiarColor()" id="b1">Cambiar Color</button>
+        </div>
+
+        <div id="lista">
+            <h2>Agregar párrafos dinámicos</h2>
+            <input type="text" id="txtInput">
+            <button id="b2">Agregar</button>
+            <button id="b3">Eliminar</button>
+        </div>
+
+        <div id="seccion-imagen">
+            <div>
+                <img
+                    id="miImagen"
+                    src="images/imagen_ejemplo.png"
+                    alt="Imagen de ejemplo"
+                />
+                <div id="hover-label">img:hover<br>border activo</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="dom_eventos.js"></script>
+</body>
+
+</html>
