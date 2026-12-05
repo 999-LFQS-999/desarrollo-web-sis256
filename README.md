@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:2563EB&height=200&section=header&text=Desarrollo%20Web%20SIS-256&fontSize=42&fontColor=F8FAFC&desc=HTML5%2C%20CSS3%2C%20JavaScript%20Fetch%20API%20(AJAX)%2C%20PHP%208%20%2B%20MySQL&descSize=16&descColor=DBEAFE" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:2563EB&height=200&section=header&text=Desarrollo%20Web%20SIS-256&fontSize=42&fontColor=F8FAFC&desc=HTML5%2C%20CSS3%2C%20JavaScript%20Fetch%20API%20%28AJAX%29%2C%20PHP%208%20%2B%20MySQL&descSize=16&descColor=DBEAFE" width="100%" />
 
 # 🌐 Desarrollo Web — SIS-256 (USFX · 01-2026)
 
-[![PHP](https://img.shields.io/badge/Backend-PHP%208%20(mysqli::prepare)-777BB4?logo=php&logoColor=white&style=for-the-badge)](https://www.php.net/) [![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)](https://www.mysql.com/) [![JavaScript](https://img.shields.io/badge/Frontend-Vanilla%20JS%20Fetch%20AJAX-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)](https://developer.mozilla.org/) [![HTML5](https://img.shields.io/badge/Markup-HTML5%20%2B%20CSS3-E34F26?logo=html5&logoColor=white&style=for-the-badge)](#estructura-del-repositorio)
+[![PHP](https://img.shields.io/badge/Backend-PHP%208%20%28mysqli::prepare%29-777BB4?logo=php&logoColor=white&style=for-the-badge)](https://www.php.net/) [![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)](https://www.mysql.com/) [![JavaScript](https://img.shields.io/badge/Frontend-Vanilla%20JS%20Fetch%20AJAX-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)](https://developer.mozilla.org/) [![HTML5](https://img.shields.io/badge/Markup-HTML5%20%2B%20CSS3-E34F26?logo=html5&logoColor=white&style=for-the-badge)](#estructura-del-repositorio)
 
 </div>
 
