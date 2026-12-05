@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:2563EB&height=200&section=header&text=Desarrollo%20Web%20SIS-256&fontSize=42&fontColor=F8FAFC&desc=HTML5%2C%20CSS3%2C%20JavaScript%20Fetch%20API%20(AJAX)%2C%20PHP%208%20%26%20MySQL&descSize=16&descColor=DBEAFE" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:2563EB&height=200&section=header&text=Desarrollo%20Web%20SIS-256&fontSize=42&fontColor=F8FAFC&desc=HTML5%2C%20CSS3%2C%20JavaScript%20Fetch%20API%20(AJAX)%2C%20PHP%208%20%2B%20MySQL&descSize=16&descColor=DBEAFE" width="100%" />
 
 # 🌐 Desarrollo Web — SIS-256 (USFX · 01-2026)
 
