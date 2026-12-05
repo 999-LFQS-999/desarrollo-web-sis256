@@ -19,7 +19,7 @@ Repositorio académico limpio de **Desarrollo Web (SIS-256 · USFX)** con la pro
 ## 🏛️ Arquitectura Web de los Proyectos Principales
 
 ```mermaid
-graph LR
+flowchart LR
     UI["Navegador (HTML5 + CSS3 + JS Fetch AJAX)"] -->|Peticiones HTTP / JSON| PHP["PHP 8 (Validación de Sesión + mysqli::prepare)"]
     PHP -->|SQL Parametrizado| DB1[("bd_veterinaria26.sql (Lab 3: CRUD + Roles)")]
     PHP -->|SQL Parametrizado| DB2[("bd_recetas.sql (Tarea 6: Catálogo + Imágenes)")]
